@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Irrex — des logiciels qui sortent du cadre",
+    "description": "Irrex Consulting est une société d'ingénierie logicielle. Nous concevons et développons des systèmes web, mobiles et métier pour les organisations qui ont dépassé les limites des outils prêts à l'emploi."
+  },
+  "header": {
+    "servicesKeyword": "val",
+    "services": "services",
+    "whoWeAreKeyword": "const",
+    "whoWeAre": "qui_sommes_nous",
+    "projects": "PROJETS",
+    "contact": "contact(irrex)"
+  },
+  "hero": {
+    "echo": "des logiciels qui sortent du cadre.",
+    "headingPre": "des ",
+    "headingHighlight": "logiciels",
+    "headingPost": " qui sortent du cadre.",
+    "typewriterPrefix": "nous créons ::",
+    "typewriterWords": "des applications web|des apps mobiles|des logiciels métier|des automatisations ia",
+    "startWithUs": "démarrer avec nous",
+    "ourRealizations": "nos réalisations"
+  },
+  "services": {
+    "chip": "sections.first()",
+    "title": "/services/",
+    "taglinePre": "des logiciels construits ",
+    "taglineHighlight": "autour de votre métier",
+    "taglinePost": " — pas l'inverse",
+    "comment": "/* des applications web modernes à l'infrastructure cloud scalable, nous concevons des solutions fiables, maintenables et pensées pour durer */",
+    "card1Title": "développement web sur mesure",
+    "card1Desc": "sites et applications web construits de zéro, entièrement adaptés à vos besoins",
+    "card2Title": "logiciels métier / de gestion",
+    "card2Desc": "des outils internes alignés sur vos processus réels",
+    "card3Title": "développement mobile",
+    "card3Desc": "android et iOS, du cahier des charges à la mise en ligne sur les stores",
+    "card4Title": "ia, intégration et automatisation",
+    "card4Desc": "connectez vos systèmes existants — fini les processus manuels",
+    "getInTouch": "parlons-en",
+    "rotateComment": "transform: rotate(15deg);"
+  },
+  "whoWeAre": {
+    "chip": "sections[2-1]",
+    "title": "/qui-sommes-nous/",
+    "commentLines": " * irrex consulting est une jeune société d'ingénierie logicielle| * | * nous concevons et développons des systèmes — web, mobile| * et métier — pour les organisations qui ont dépassé les| * limites des outils prêts à l'emploi| * | * nous partons du problème réel, jamais d'un template| * | * chaque système est conçu à partir de vos contraintes,| * de votre réalité opérationnelle et de vos données",
+    "terminalTitle": "irrex cli - philosophy.txt",
+    "terminalCommand": "cat philosophy.txt",
+    "philosophy1": "pas de solutions copiées-collées",
+    "philosophy2": "concevoir à partir du problème",
+    "philosophy3": "jamais depuis un template",
+    "philosophy4": "livrer, mesurer, itérer",
+    "banner": "all_is_possible = true;",
+    "textUs": "écris-nous"
+  },
+  "projects": {
+    "chip": "sections[2]",
+    "title": "/projets/",
+    "consoleLog": "console.log(projects)",
+    "consoleResult": ">> [nafa]",
+    "nafaChip": "projects[0]",
+    "nafaDesc": "une solution en trois modules pour gérer les opérations de l'entreprise — de l'inventaire aux ventes, du fournisseur au client",
+    "module1Name": "nafa pro",
+    "module1Desc": "stocks, ventes, approvisionnements, produits",
+    "module1Status": "disponible",
+    "module2Name": "nafa client",
+    "module2Desc": "l'interface côté client",
+    "module2Status": "planifié",
+    "module3Name": "nafa stock",
+    "module3Desc": "gestion d'entrepôt",
+    "module3Status": "planifié",
+    "seeNafa": "voir nafa",
+    "undefined1": "projects[1] = undefined;",
+    "undefined2": "projects[2] = undefined;",
+    "addYourProject": "ajoutez votre projet"
+  },
+  "clients": {
+    "command": "$ ls clients/",
+    "client0Chip": "clients[0]",
+    "client0Name": "Exelite",
+    "client1": "clients[1]",
+    "client2": "clients[2]"
+  },
+  "contact": {
+    "chip": "sections.last()",
+    "title": "/contact/",
+    "command": "$ irrex --contact",
+    "emailLabel": "1 irrex.email = ",
+    "emailValue": "contact@irrex.tech",
+    "telLabel": "2 irrex.tel = ",
+    "telValue": "+22370000000",
+    "baseLabel": "3 irrex.base = ",
+    "baseValue": "nowhere",
+    "linkedinLabel": "4 irrex.linkedin = ",
+    "linkedinValue": "/in/irrex",
+    "punchline1": "là où le conventionnel s'arrête",
+    "punchline2": "l'innovation commence",
+    "sub1": "un projet en tête ?",
+    "sub2": "construisons quelque chose d'exceptionnel ensemble",
+    "writeUs": "écrivez-nous"
+  },
+  "footer": {
+    "tagline": "tout est carré, juste comme notre travail",
+    "copyright": "© 2026 Irrex Consulting",
+    "section0": "sections[0]",
+    "section1": "sections[1]",
+    "section2": "sections[2]",
+    "section3": "sections[3]"
+  },
+  "modal": {
+    "title": "contactez-nous",
+    "fullName": "nom complet",
+    "email": "email",
+    "message": "message",
+    "submit": "envoyer",
+    "notWired": "// formulaire pas encore branché — écrivez à contact@irrex.tech",
+    "close": "fermer"
+  }
+}

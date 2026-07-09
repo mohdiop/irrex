@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# Irrex Consulting — Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site vitrine d'Irrex Consulting, implémenté depuis le design Figma « Irrex Branding ».
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [Next.js 15](https://nextjs.org) (App Router) + TypeScript
+- [Tailwind CSS v4](https://tailwindcss.com)
+- [next-intl](https://next-intl.dev) — bilingue EN (`/en`, défaut) / FR (`/fr`)
+- Police : JetBrains Mono (Google Fonts, via `next/font`)
+- Gestionnaire de paquets : [bun](https://bun.sh)
 
-## React Compiler
+## Développement
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+bun install
+bun run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Le site est servi sur http://localhost:3000 (redirige vers `/en`).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Build & production
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+bun run build
+bun run start
 ```
+
+## Déploiement sur Render
+
+Créer un **Web Service** pointant sur ce repo avec :
+
+- **Build command** : `bun install && bun run build`
+- **Start command** : `bun run start`
+- **Environment** : Node (ou l'image bun de Render)
+
+Render fournit la variable `PORT` automatiquement ; `next start` la respecte.
+
+## Structure
+
+- `src/app/[locale]/` — layout (fonts, metadata par locale) et page
+- `src/components/` — sections de la landing (Hero, Services, WhoWeAre, Projects, Clients, Contact, Footer…) + modale de contact (UI seule pour l'instant)
+- `src/messages/{en,fr}.json` — tous les textes
+- `src/i18n/` + `src/middleware.ts` — routing next-intl
+
+## Design
+
+Fichier Figma : [Irrex Branding](https://www.figma.com/design/8TZTLxE7YtKFtRYz2nRmiU/Irrex-Branding?node-id=0-1)
+
+Tokens principaux : `irrex #b5f70f`, `ink #0d0d0f`, `fog #f4f6f8`, `steel #93a1af`, `deco #686868`, accent Nafa `#febf10`.

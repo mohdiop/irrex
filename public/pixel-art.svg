@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 300 195" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Vector">
+<path d="M52 0H212V30H52V0Z" fill="var(--fill-0, #0D0D0F)"/>
+<path d="M29 30H249V135H29V30Z" fill="var(--fill-0, #0D0D0F)"/>
+<path d="M270 165H300V195H270V165Z" fill="var(--fill-0, #0D0D0F)"/>
+<path d="M300 165H260V195H230V165H220V195H190V165H110V195H80V165H70V195H40V165H30V195H0V135H300V165Z" fill="var(--fill-0, #0D0D0F)"/>
+<path d="M55 33H110V133H55V33Z" fill="#F4F6F8"/>
+<path d="M78 43H103V123H78V43Z" fill="var(--fill-0, #0D0D0F)"/>
+<path d="M127 33H182V133H127V33Z" fill="#F4F6F8"/>
+<path d="M140 43H165V123H140V43Z" fill="var(--fill-0, #0D0D0F)"/>
+</g>
+</svg>

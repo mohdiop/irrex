@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Irrex — we build software that doesn't fit the box",
+    "description": "Irrex Consulting is a software engineering firm. We design and develop web, mobile and business-specific systems for organizations that have outgrown off-the-shelf tools."
+  },
+  "header": {
+    "servicesKeyword": "val",
+    "services": "services",
+    "whoWeAreKeyword": "const",
+    "whoWeAre": "who_we_are",
+    "projects": "PROJECTS",
+    "contact": "contact(irrex)"
+  },
+  "hero": {
+    "echo": "we build software that doesn't fit the box.",
+    "headingPre": "build ",
+    "headingHighlight": "software",
+    "headingPost": " that doesn't fit the box.",
+    "typewriterPrefix": "we build ::",
+    "typewriterWords": "web applications|mobile apps|business software|ai automations",
+    "startWithUs": "start with us",
+    "ourRealizations": "our realizations"
+  },
+  "services": {
+    "chip": "sections.first()",
+    "title": "/services/",
+    "taglinePre": "software built ",
+    "taglineHighlight": "around your business",
+    "taglinePost": " — not the other way around",
+    "comment": "/* from modern web applications to scalable cloud infrastructure, we design solutions that are reliable, maintainable and built for growth */",
+    "card1Title": "custom web development",
+    "card1Desc": "websites and web applications built from scratch, fully customized to your requirements",
+    "card2Title": "business / management software",
+    "card2Desc": "internal tools aligned with your actual processes",
+    "card3Title": "mobile development",
+    "card3Desc": "android and iOS, from specifications to launch on the app stores",
+    "card4Title": "ai, integration and automation",
+    "card4Desc": "connect existing systems — no more manual processes",
+    "getInTouch": "get in touch",
+    "rotateComment": "transform: rotate(15deg);"
+  },
+  "whoWeAre": {
+    "chip": "sections[2-1]",
+    "title": "/who-we-are/",
+    "commentLines": " * irrex consulting is a young software engineering firm| * | * we design and develop systems—web, mobile, and business-| * specific—for organizations that have outgrown the| * capabilities of off-the-shelf tools| * | * we start with the actual problem, not a template| * | * each system is designed based on your specific constraints,| * operational reality, and data",
+    "terminalTitle": "irrex cli - philosophy.txt",
+    "terminalCommand": "cat philosophy.txt",
+    "philosophy1": "no copy-paste solutions",
+    "philosophy2": "design starting from the problem",
+    "philosophy3": "never from a template",
+    "philosophy4": "deliver, measure, iterate",
+    "banner": "all_is_possible = true;",
+    "textUs": "text us"
+  },
+  "projects": {
+    "chip": "sections[2]",
+    "title": "/projects/",
+    "consoleLog": "console.log(projects)",
+    "consoleResult": ">> [nafa]",
+    "nafaChip": "projects[0]",
+    "nafaDesc": "a three-module solution for managing business operations—from inventory to sales, and from supplier to customer",
+    "module1Name": "nafa pro",
+    "module1Desc": "stocks, sales, provisions, products",
+    "module1Status": "available",
+    "module2Name": "nafa client",
+    "module2Desc": "the client-side interface",
+    "module2Status": "planified",
+    "module3Name": "nafa stock",
+    "module3Desc": "warehouse management",
+    "module3Status": "planified",
+    "seeNafa": "see nafa",
+    "undefined1": "projects[1] = undefined;",
+    "undefined2": "projects[2] = undefined;",
+    "addYourProject": "add your project"
+  },
+  "clients": {
+    "command": "$ ls clients/",
+    "client0Chip": "clients[0]",
+    "client0Name": "Exelite",
+    "client1": "clients[1]",
+    "client2": "clients[2]"
+  },
+  "contact": {
+    "chip": "sections.last()",
+    "title": "/contact/",
+    "command": "$ irrex --contact",
+    "emailLabel": "1 irrex.email = ",
+    "emailValue": "contact@irrex.tech",
+    "telLabel": "2 irrex.tel = ",
+    "telValue": "+22370000000",
+    "baseLabel": "3 irrex.base = ",
+    "baseValue": "nowhere",
+    "linkedinLabel": "4 irrex.linkedin = ",
+    "linkedinValue": "/in/irrex",
+    "punchline1": "where conventional ends",
+    "punchline2": "innovation begins",
+    "sub1": "have a project in mind?",
+    "sub2": "let's build something exceptional together",
+    "writeUs": "write us"
+  },
+  "footer": {
+    "tagline": "everything is squared away — just like our work",
+    "copyright": "© 2026 Irrex Consulting",
+    "section0": "sections[0]",
+    "section1": "sections[1]",
+    "section2": "sections[2]",
+    "section3": "sections[3]"
+  },
+  "modal": {
+    "title": "contact us",
+    "fullName": "full name",
+    "email": "email",
+    "message": "message",
+    "submit": "submit",
+    "notWired": "// form not wired yet — write to contact@irrex.tech",
+    "close": "close"
+  }
+}
