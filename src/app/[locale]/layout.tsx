@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import CustomCursor from "@/components/CustomCursor";
 import "../globals.css";
 
 const jetbrainsMono = JetBrains_Mono({
@@ -46,7 +47,10 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className={jetbrainsMono.variable}>
       <body className="bg-ink font-mono text-fog antialiased">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <CustomCursor />
+          {children}
+        </NextIntlClientProvider>
       </body>
     </html>
   );

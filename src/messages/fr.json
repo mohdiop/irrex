@@ -36,8 +36,7 @@
     "card3Desc": "android et iOS, du cahier des charges à la mise en ligne sur les stores",
     "card4Title": "ia, intégration et automatisation",
     "card4Desc": "connectez vos systèmes existants — fini les processus manuels",
-    "getInTouch": "parlons-en",
-    "rotateComment": "transform: rotate(15deg);"
+    "getInTouch": "parlons-en"
   },
   "whoWeAre": {
     "chip": "sections[2-1]",
@@ -71,6 +70,7 @@
     "seeNafa": "voir nafa",
     "undefined1": "projects[1] = undefined;",
     "undefined2": "projects[2] = undefined;",
+    "undefinedHover": "// votre projet ici",
     "addYourProject": "ajoutez votre projet"
   },
   "clients": {
@@ -78,7 +78,8 @@
     "client0Chip": "clients[0]",
     "client0Name": "Exelite",
     "client1": "clients[1]",
-    "client2": "clients[2]"
+    "client2": "clients[2]",
+    "clientHover": "// votre logo ici"
   },
   "contact": {
     "chip": "sections.last()",
@@ -106,13 +107,27 @@
     "section2": "sections[2]",
     "section3": "sections[3]"
   },
-  "modal": {
-    "title": "contactez-nous",
+  "contactPage": {
+    "metaTitle": "contact — irrex",
+    "comment": "// parlez-nous de votre projet — réponse sous 24 heures",
+    "next1": "nous lisons votre message — attentivement",
+    "next2": "nous répondons sous 24 heures",
+    "next3": "nous planifions un appel si besoin",
     "fullName": "nom complet",
     "email": "email",
+    "subject": "sujet",
+    "subjectPlaceholder": "choisissez un sujet…",
+    "subjectWeb": "développement web",
+    "subjectMobile": "développement mobile",
+    "subjectBusiness": "logiciel métier / de gestion",
+    "subjectAi": "ia, intégration & automatisation",
+    "subjectOther": "autre",
+    "subjectOtherPlaceholder": "dites-nous de quoi il s'agit",
     "message": "message",
     "submit": "envoyer",
+    "requiredHint": "// tous les champs sont requis",
+    "sentTitle": "message en file d'attente",
     "notWired": "// formulaire pas encore branché — écrivez à contact@irrex.tech",
-    "close": "fermer"
+    "writeEmail": "écrire un email"
   }
 }

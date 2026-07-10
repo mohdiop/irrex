@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import Reveal from "./Reveal";
-import { useContactModal } from "./ContactModal";
+import { useContactCta } from "@/hooks/useContactCta";
 
 /* deterministic pseudo-random generator so server and client render the same scatter */
 function mulberry32(seed: number) {
@@ -96,7 +96,7 @@ function SpiderArt({
 
 function Spider() {
   const t = useTranslations("whoWeAre");
-  const { open } = useContactModal();
+  const { open } = useContactCta();
   const ref = useRef<HTMLDivElement>(null);
   const [pupil, setPupil] = useState({ dx: 0, dy: 0 });
   const [blink, setBlink] = useState(false);

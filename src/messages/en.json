@@ -36,8 +36,7 @@
     "card3Desc": "android and iOS, from specifications to launch on the app stores",
     "card4Title": "ai, integration and automation",
     "card4Desc": "connect existing systems — no more manual processes",
-    "getInTouch": "get in touch",
-    "rotateComment": "transform: rotate(15deg);"
+    "getInTouch": "get in touch"
   },
   "whoWeAre": {
     "chip": "sections[2-1]",
@@ -71,6 +70,7 @@
     "seeNafa": "see nafa",
     "undefined1": "projects[1] = undefined;",
     "undefined2": "projects[2] = undefined;",
+    "undefinedHover": "// your project here",
     "addYourProject": "add your project"
   },
   "clients": {
@@ -78,7 +78,8 @@
     "client0Chip": "clients[0]",
     "client0Name": "Exelite",
     "client1": "clients[1]",
-    "client2": "clients[2]"
+    "client2": "clients[2]",
+    "clientHover": "// your logo here"
   },
   "contact": {
     "chip": "sections.last()",
@@ -106,13 +107,27 @@
     "section2": "sections[2]",
     "section3": "sections[3]"
   },
-  "modal": {
-    "title": "contact us",
+  "contactPage": {
+    "metaTitle": "contact — irrex",
+    "comment": "// tell us about your project — we reply within 24 hours",
+    "next1": "we read your message — carefully",
+    "next2": "we reply within 24 hours",
+    "next3": "we schedule a call if needed",
     "fullName": "full name",
     "email": "email",
+    "subject": "subject",
+    "subjectPlaceholder": "select a subject…",
+    "subjectWeb": "web development",
+    "subjectMobile": "mobile development",
+    "subjectBusiness": "business / management software",
+    "subjectAi": "ai, integration & automation",
+    "subjectOther": "other",
+    "subjectOtherPlaceholder": "tell us what it's about",
     "message": "message",
     "submit": "submit",
+    "requiredHint": "// all fields are required",
+    "sentTitle": "message queued",
     "notWired": "// form not wired yet — write to contact@irrex.tech",
-    "close": "close"
+    "writeEmail": "write an email"
   }
 }

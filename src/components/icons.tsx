@@ -55,6 +55,17 @@ export function ArrowRightLongIcon(props: IconProps) {
   );
 }
 
+export function ArrowLeftLongIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path
+        transform="rotate(180 12 12.364)"
+        d="M2.00014 13.3639L2 11.364H18.1719L14.2222 7.41421L15.6364 6L22.0004 12.364L15.6364 18.728L14.2222 17.3137L18.172 13.364L2.00014 13.3639Z"
+      />
+    </Icon>
+  );
+}
+
 export function ArrowDownLongIcon(props: IconProps) {
   return (
     <Icon {...props}>
@@ -95,6 +106,14 @@ export function FileTextIcon(props: IconProps) {
   );
 }
 
+export function ListUnorderedIcon(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="M8 4H21V6H8V4ZM4.5 6.5C3.67157 6.5 3 5.82843 3 5C3 4.17157 3.67157 3.5 4.5 3.5C5.32843 3.5 6 4.17157 6 5C6 5.82843 5.32843 6.5 4.5 6.5ZM4.5 13.5C3.67157 13.5 3 12.8284 3 12C3 11.1716 3.67157 10.5 4.5 10.5C5.32843 10.5 6 11.1716 6 12C6 12.8284 5.32843 13.5 4.5 13.5ZM4.5 20.5C3.67157 20.5 3 19.8284 3 19C3 18.1716 3.67157 17.5 4.5 17.5C5.32843 17.5 6 18.1716 6 19C6 19.8284 5.32843 20.5 4.5 20.5ZM8 11H21V13H8V11ZM8 18H21V20H8V18Z" />
+    </Icon>
+  );
+}
+
 export function MenuIcon(props: IconProps) {
   return (
     <Icon {...props}>
@@ -119,6 +138,7 @@ export function IrrexLogoIcon(props: React.SVGProps<SVGSVGElement>) {
         fill="#F4F6F8"
       />
       <path
+        className="irrex-logo-bar"
         d="M0.850999 7.25961L0 4.06772L15.1052 0L15.9562 3.19189L0.850999 7.25961Z"
         fill="#B5F70F"
       />

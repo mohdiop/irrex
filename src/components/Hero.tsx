@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { useContactModal } from "./ContactModal";
+import { useContactCta } from "@/hooks/useContactCta";
 import { ArrowDownLongIcon } from "./icons";
 
 /* 50px grid cells of the right-side decoration, relative to a 344x491 canvas */
@@ -78,10 +78,27 @@ function GridCell({ x, y }: { x: number; y: number }) {
     timer.current = setTimeout(() => setFill(null), 1600);
   };
 
+  // occasionally the cell lights up on its own, like idle activity on a grid
   useEffect(() => {
+    let alive = true;
+    let idle: ReturnType<typeof setTimeout>;
+    const schedule = () => {
+      idle = setTimeout(
+        () => {
+          if (!alive) return;
+          ignite();
+          schedule();
+        },
+        8000 + Math.random() * 25000,
+      );
+    };
+    schedule();
     return () => {
+      alive = false;
+      clearTimeout(idle);
       if (timer.current) clearTimeout(timer.current);
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
@@ -169,7 +186,7 @@ function EchoLine({
 
 export default function Hero() {
   const t = useTranslations("hero");
-  const { open } = useContactModal();
+  const { open } = useContactCta();
   const words = t("typewriterWords").split("|");
   const typed = useTypewriter(words);
 
@@ -197,7 +214,7 @@ export default function Hero() {
             <button
               type="button"
               onClick={open}
-              className="h-12 w-full cursor-pointer bg-irrex text-[16px] font-bold text-ink transition-opacity hover:opacity-85 sm:w-[200px]"
+              className="h-12 w-full cursor-pointer border border-irrex bg-irrex text-[16px] font-bold text-ink transition-colors hover:bg-ink hover:text-irrex sm:w-[200px]"
             >
               {t("startWithUs")}
             </button>

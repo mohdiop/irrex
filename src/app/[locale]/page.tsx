@@ -1,7 +1,8 @@
 import { setRequestLocale } from "next-intl/server";
+import BootIntro from "@/components/BootIntro";
 import Clients from "@/components/Clients";
 import Contact from "@/components/Contact";
-import { ContactModalProvider } from "@/components/ContactModal";
+import ScrollProgress from "@/components/ScrollProgress";
 import Footer from "@/components/Footer";
 import GitMarquee from "@/components/GitMarquee";
 import Header from "@/components/Header";
@@ -20,7 +21,9 @@ export default async function Home({
   setRequestLocale(locale);
 
   return (
-    <ContactModalProvider>
+    <>
+      <BootIntro />
+      <ScrollProgress />
       <Header />
       <main>
         <Hero />
@@ -33,6 +36,6 @@ export default async function Home({
         <Contact />
       </main>
       <Footer />
-    </ContactModalProvider>
+    </>
   );
 }

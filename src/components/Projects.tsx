@@ -3,14 +3,14 @@
 import { useTranslations } from "next-intl";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
-import { useContactModal } from "./ContactModal";
+import { useContactCta } from "@/hooks/useContactCta";
 import { AddLargeIcon, ArrowRightLongIcon } from "./icons";
 
 const NAFA = "#febf10";
 
 export default function Projects() {
   const t = useTranslations("projects");
-  const { open } = useContactModal();
+  const { open } = useContactCta();
 
   const modules = [
     {
@@ -114,23 +114,37 @@ export default function Projects() {
 
               <a
                 href="#"
-                className="mt-[50px] flex h-12 w-[200px] items-center justify-center gap-[20px] text-[16px] font-bold text-ink transition-opacity hover:opacity-85"
+                className="group mt-[50px] flex h-12 w-[200px] items-center justify-center gap-[20px] text-[16px] font-bold text-ink transition-opacity hover:opacity-90"
                 style={{ backgroundColor: NAFA }}
               >
                 {t("seeNafa")}
-                <ArrowRightLongIcon width={24} height={24} />
+                <ArrowRightLongIcon
+                  width={24}
+                  height={24}
+                  className="transition-transform duration-300 group-hover:translate-x-2"
+                />
               </a>
             </div>
           </div>
         </Reveal>
 
-        {/* undefined slots */}
+        {/* undefined slots: hover reveals the invitation, click opens the modal */}
         <div className="flex flex-col gap-[45px] lg:h-[622px] lg:justify-between lg:gap-0">
           {[t("undefined1"), t("undefined2")].map((label, i) => (
             <Reveal key={label} delay={i * 120}>
-              <div className="flex h-[196px] items-center justify-center border border-dashed border-deco lg:h-[277px]">
-                <span className="text-[16px] text-deco">{label}</span>
-              </div>
+              <button
+                type="button"
+                onClick={open}
+                className="group grid h-[196px] w-full cursor-pointer place-items-center border border-dashed border-deco transition-colors duration-300 hover:border-irrex lg:h-[277px]"
+              >
+                <span className="col-start-1 row-start-1 text-[16px] text-deco transition-opacity duration-300 group-hover:opacity-0">
+                  {label}
+                </span>
+                <span className="col-start-1 row-start-1 text-[16px] text-irrex opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                  {t("undefinedHover")}
+                  <span className="ml-1 inline-block h-[14px] w-[8px] animate-blink bg-irrex align-middle" />
+                </span>
+              </button>
             </Reveal>
           ))}
         </div>
@@ -140,7 +154,7 @@ export default function Projects() {
         <button
           type="button"
           onClick={open}
-          className="mx-auto mt-[112px] flex h-12 w-full cursor-pointer items-center justify-center gap-[25px] bg-irrex text-[16px] font-bold text-ink transition-opacity hover:opacity-85 lg:w-[300px]"
+          className="mx-auto mt-[112px] flex h-12 w-full cursor-pointer items-center justify-center gap-[25px] border border-irrex bg-irrex text-[16px] font-bold text-ink transition-colors hover:bg-ink hover:text-irrex lg:w-[300px]"
         >
           <AddLargeIcon width={24} height={24} />
           {t("addYourProject")}

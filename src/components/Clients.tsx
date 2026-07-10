@@ -2,9 +2,11 @@
 
 import { useTranslations } from "next-intl";
 import Reveal from "./Reveal";
+import { useContactCta } from "@/hooks/useContactCta";
 
 export default function Clients() {
   const t = useTranslations("clients");
+  const { open } = useContactCta();
 
   return (
     <section className="mx-auto max-w-[1280px] px-[30px] pt-[86px] lg:px-[71px]">
@@ -26,11 +28,22 @@ export default function Clients() {
           </div>
         </Reveal>
 
+        {/* free slots: hover reveals the invitation, click opens the modal */}
         {[t("client1"), t("client2")].map((label, i) => (
           <Reveal key={label} delay={(i + 1) * 120}>
-            <div className="flex h-[150px] items-center justify-center border border-dashed border-deco">
-              <span className="text-[16px] text-deco">{label}</span>
-            </div>
+            <button
+              type="button"
+              onClick={open}
+              className="group grid h-[150px] w-full cursor-pointer place-items-center border border-dashed border-deco transition-colors duration-300 hover:border-irrex"
+            >
+              <span className="col-start-1 row-start-1 text-[16px] text-deco transition-opacity duration-300 group-hover:opacity-0">
+                {label}
+              </span>
+              <span className="col-start-1 row-start-1 text-[16px] text-irrex opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                {t("clientHover")}
+                <span className="ml-1 inline-block h-[14px] w-[8px] animate-blink bg-irrex align-middle" />
+              </span>
+            </button>
           </Reveal>
         ))}
       </div>
