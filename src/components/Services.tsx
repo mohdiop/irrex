@@ -51,8 +51,6 @@ function GetInTouch() {
   const [deg, setDeg] = useState(15);
   const degRef = useRef(15);
   const degRaf = useRef(0);
-  const btnRef = useRef<HTMLButtonElement>(null);
-  const gyroActive = useRef(false);
 
   const setSquare = (i: number, value: boolean) =>
     setShown((prev) => {
@@ -94,49 +92,8 @@ function GetInTouch() {
     };
   }, [inView]);
 
-  // on touch devices the phone's gyroscope drives the button's tilt:
-  // at 15° of device roll the button sits level, beyond it leans the other way
-  useEffect(() => {
-    if (!window.matchMedia("(pointer: coarse)").matches) return;
-    if (typeof DeviceOrientationEvent === "undefined") return;
-    if (prefersReducedMotion()) return;
-
-    const onOrientation = (e: DeviceOrientationEvent) => {
-      const btn = btnRef.current;
-      if (!btn || e.gamma === null) return;
-      gyroActive.current = true;
-      const target = Math.max(-40, Math.min(40, -15 + e.gamma));
-      // inline standalone `rotate` overrides the -rotate-15 class; the button's
-      // 300ms transition smooths the sensor stream into a trailing motion
-      btn.style.rotate = `${target}deg`;
-      const rounded = Math.round(-target);
-      if (rounded !== degRef.current) {
-        degRef.current = rounded;
-        setDeg(rounded);
-      }
-    };
-
-    // iOS only delivers orientation events after an explicit user-gesture request
-    const requestPermission = () => {
-      const request = (
-        DeviceOrientationEvent as unknown as {
-          requestPermission?: () => Promise<"granted" | "denied">;
-        }
-      ).requestPermission;
-      request?.().catch(() => {});
-    };
-
-    window.addEventListener("deviceorientation", onOrientation);
-    window.addEventListener("touchstart", requestPermission, { once: true });
-    return () => {
-      window.removeEventListener("deviceorientation", onOrientation);
-      window.removeEventListener("touchstart", requestPermission);
-    };
-  }, []);
-
   // the decorative comment counts the button's live rotation: 15deg -> 0deg
   const animateDeg = (to: number) => {
-    if (gyroActive.current) return; // the gyroscope owns the tilt on mobile
     cancelAnimationFrame(degRaf.current);
     if (prefersReducedMotion()) {
       degRef.current = to;
@@ -204,7 +161,6 @@ function GetInTouch() {
 
       <div className="flex h-full items-center justify-center">
         <button
-          ref={btnRef}
           type="button"
           onClick={open}
           onPointerEnter={() => animateDeg(0)}
